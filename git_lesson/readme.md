@@ -4,4 +4,5 @@
     <li>Html</li>
     <li>Css</li>
     <li>Git</li>
+    <li>JavaScript</li>
 </ol>
